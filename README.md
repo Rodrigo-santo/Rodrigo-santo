@@ -1,10 +1,10 @@
 # 👋 Rodrigo Alves
 
-**Técnico de projeção cinematográfica · Servidores · Tecnologia & audiovisual**
+**Técnico de projeção cinematográfica · Servidores · Automação · Tecnologia & audiovisual**
 
-Crio e exploro experiências que conectam pessoas, imagens e ambientes digitais. Atuo com operação de servidores de projeção cinematográfica, sistemas digitais de exibição e suporte técnico à infraestrutura audiovisual. Essa experiência inspira meus projetos de desenvolvimento de software, visualização em tempo real, arte digital e interatividade.
+Crio e exploro experiências que conectam pessoas, imagens e ambientes digitais. Atuo com servidores de cinema digital e sistemas de projeção, incluindo equipamentos Christie, além de suporte técnico à infraestrutura audiovisual. Exploro automação de processos, inteligência artificial aplicada, desenvolvimento de software e visualização em tempo real para criar experiências interativas.
 
-<img alt="Audiovisual, visualização 3D, desenvolvimento web e servidores" src="./assets/areas.svg" width="100%"/>
+<img alt="Audiovisual, visualização 3D, desenvolvimento web, servidores de cinema, automação e exploração de IA" src="./assets/areas.svg" width="100%"/>
 
 ---
 
