@@ -10,7 +10,7 @@ Crio e exploro experiências que conectam pessoas, imagens e ambientes digitais.
 
 ## 💻 Linguagens e tecnologias
 
-<img alt="HTML5, CSS3, JavaScript, Canvas, TouchDesigner, Git, Christie Digital, Dolby Atmos, servidores, automação e IA" src="./assets/tecnologias.svg" width="100%"/>
+<img alt="HTML5, CSS3, JavaScript, Canvas, TouchDesigner, Git, Christie Digital, Dolby Atmos, servidores, automação e IA" src="./assets/tecnologias-cinema.svg" width="100%"/>
 
 ## 📊 Portfólio e áreas de atuação
 
