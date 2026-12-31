@@ -2,7 +2,7 @@
 
 **Técnico de projeção cinematográfica · Servidores · Automação · Tecnologia & audiovisual**
 
-Crio e exploro experiências que conectam pessoas, imagens e ambientes digitais. Atuo com servidores de cinema digital e sistemas de projeção, incluindo equipamentos Christie, além de suporte técnico à infraestrutura audiovisual. Exploro automação de processos, inteligência artificial aplicada, desenvolvimento de software e visualização em tempo real para criar experiências interativas.
+Crio e exploro experiências que conectam pessoas, imagens e ambientes digitais. Atuo com servidores de cinema digital e sistemas de projeção, incluindo equipamentos **Christie Digital**, além de suporte técnico à infraestrutura audiovisual. Exploro automação de processos, inteligência artificial aplicada, desenvolvimento de software e visualização em tempo real para criar experiências interativas.
 
 <img alt="Audiovisual, visualização 3D, desenvolvimento web, servidores de cinema, automação e exploração de IA" src="./assets/areas.svg" width="100%"/>
 
